@@ -14,7 +14,7 @@
 | **Pricing Model** | Hourly Rental (**$0.80 / hr**) | Pay-per-token |
 | **Input Tokens** | 184,500 | ~187,000 |
 | **Output Tokens** | 72,923 | *Pending Calculation* |
-| **Duration** | ~434 seconds (~7.2 mins) | ~20 mins [^1] |
+| **Duration** | ~434 seconds (~7.2 mins) | ~20 mins <sup><a href="#fn1">[1]</a></sup> |
 | **Total Cost** | **$0.36** | **$0.03** |
 
 ### Key Observations
@@ -30,4 +30,4 @@ Still, if we try custom workflows, I think HGF is quite useful.
 
 # FootNotes
 
-[^1]: The file upload time is included here. Our logic here uploads page by page, and we tried a 80-page Gazette. 
+<a name="fn1">[1]</a>: The file upload time is included here. Our logic here uploads page by page, and we tried a 80-page Gazette. 
