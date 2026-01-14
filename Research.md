@@ -14,7 +14,7 @@
 | **Pricing Model** | Hourly Rental (**$0.80 / hr**) | Pay-per-token |
 | **Input Tokens** | 184,500 | ~187,000 |
 | **Output Tokens** | 72,923 | *Pending Calculation* |
-| **Duration** | ~434 seconds (~7.2 mins) | ~20 mins[^1] |
+| **Duration** | ~434 seconds (~7.2 mins) | ~20 mins [^1] |
 | **Total Cost** | **$0.36** | **$0.03** |
 
 ### Key Observations
