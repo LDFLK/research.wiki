@@ -6,6 +6,11 @@
 
 ## Research on DeepSeek OCR vs Google Gemini Files API
 
+### How it was done
+
+Both workloads use an agentic workflow, which uses a map-reduce approach where
+We feed each page and do the LLM ops, and then aggregate to get the final response.
+
 ### OCR Cost & Performance Comparison
 
 | Metric | HuggingFace Hosted (DeepSeek) | Gemini Files API (2.0 Flash) |
@@ -30,4 +35,4 @@ Still, if we try custom workflows, I think HGF is quite useful.
 
 # FootNotes
 
-<a name="fn1">[1]</a>: The file upload time is included here. Our logic here uploads page by page, and we tried a 80-page Gazette. 
+<a name="fn1">[1]</a>: The file upload time is included here. Our logic here uploads page by page, and we tried an 80-page Gazette. 
